@@ -1,0 +1,26 @@
+body{background-color: blueviolet;}
+.responsive {width: 100%;aspect-ratio: 16/9;}
+.sns-btn {
+    display: flex;
+    margin-top: 20px;
+    list-style: none;
+    padding: 0;
+    }
+    
+.sns-btn li {
+    margin-right: 10px;
+    }
+.fc {
+        color: #3C3;
+    }
+.fc1 {
+        color: #3Cb;
+    }
+.fc3 {
+        color: #fff;
+
+        font-family:  serif; 
+}
+.fc4 {
+    color: #800080;
+}

@@ -24,3 +24,21 @@ body{background-color: blueviolet;}
 .fc4 {
     color: #800080;
 }
+
+/* Responsive layout for phones and tablets */
+@media (max-width: 767.98px) {
+  #wrapper .text-center { display: flex; flex-wrap: wrap; justify-content: center; gap: 5px; padding: 8px 12px; }
+  h1 { font-size: clamp(24px, 7vw, 36px); padding: 0 12px; }
+  h2 { font-size: 24px; }
+  h4 { font-size: 20px; }
+  h5 { font-size: 16px; line-height: 1.65; }
+  .container { width: 100%; max-width: 100%; }
+  .row { margin-left: 0; margin-right: 0; }
+  img { max-width: 100%; height: auto; }
+  .row > img { display: block; margin: 0 auto; width: 100%; height: auto; }
+  .row > .col-6 { flex: 0 0 100%; max-width: 100%; padding: 8px 0; }
+  .row > .col-4 { padding: 0 4px; }
+  iframe { display: block; width: 100%; max-width: 100%; height: auto; aspect-ratio: 16 / 9; margin: 0 auto; }
+  .footer, .footer h6 { overflow-wrap: anywhere; }
+  .sns-btn img { max-width: 48px; height: auto; }
+}
